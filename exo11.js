@@ -1,6 +1,4 @@
-function trouverPlusAge(tabPersonnes) {
-	let plusAge = []
-}
+function trouverPlusAge(tabPersonnes) {}
 
 console.log(
 	trouverPlusAge([
